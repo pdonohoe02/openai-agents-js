@@ -9,6 +9,7 @@
   "scripts": {
     "build-check": "tsc --noEmit",
     "start:stdio": "node filesystem-example.ts",
+    "start:floo": "node floo-example.ts",
     "start:streamable-http": "node streamable-http-example.ts",
     "start:hosted-mcp-on-approval": "node hosted-mcp-on-approval.ts",
     "start:hosted-mcp-human-in-the-loop": "node hosted-mcp-human-in-the-loop.ts",

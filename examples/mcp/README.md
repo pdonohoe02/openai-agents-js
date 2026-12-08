@@ -31,6 +31,12 @@ pnpm -F mcp start:get-all-tools
 pnpm -F mcp start:mcp-servers
 ```
 
+`floo-example.ts` connects to Floo, a remote MCP server for building and running production web apps with your agent (hosting, Postgres, auth, scheduled jobs and storage, managed through MCP). It uses `MCPServerStreamableHttp` pointed at `https://api.getfloo.com/mcp` with your Floo API key sent as a Bearer token. Set `FLOO_KEY` first, then run the example from the repository root (Floo also supports OAuth; see https://getfloo.com/docs/guides/mcp):
+
+```bash
+FLOO_KEY=<your-floo-api-key> pnpm -F mcp start:floo
+```
+
 ## Runtime requirements
 
-Use Node.js 22.18 or later within the 22.x line, Node.js 24.x, or Node.js 26 or later. The following commands execute TypeScript directly with Node.js: `start:stdio`, `start:streamable-http`, `start:hosted-mcp-on-approval`, `start:hosted-mcp-human-in-the-loop`, `start:hosted-mcp-simple`, `start:tool-filter`, `start:sse`, `start:get-all-tools`.
+Use Node.js 22.18 or later within the 22.x line, Node.js 24.x, or Node.js 26 or later. The following commands execute TypeScript directly with Node.js: `start:stdio`, `start:streamable-http`, `start:floo`, `start:hosted-mcp-on-approval`, `start:hosted-mcp-human-in-the-loop`, `start:hosted-mcp-simple`, `start:tool-filter`, `start:sse`, `start:get-all-tools`.
